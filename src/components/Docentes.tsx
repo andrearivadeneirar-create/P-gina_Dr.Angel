@@ -1,5 +1,6 @@
 import { Users, BookOpen, Palette, Music, Heart } from "lucide-react";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
+import ProfesoresAngelF from './Images/ProfesoresAngelF.png';
 
 export function Docentes() {
   const areas = [
@@ -40,7 +41,7 @@ export function Docentes() {
             <div className="absolute -top-6 -left-6 w-32 h-32 bg-primary/10 rounded-full blur-2xl"></div>
             <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-secondary/10 rounded-full blur-2xl"></div>
             <ImageWithFallback
-              src="https://images.unsplash.com/photo-1739249327281-e918124ac540?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0ZWFjaGVycyUyMHN0dWRlbnRzJTIwZWR1Y2F0aW9ufGVufDF8fHx8MTc2MjYwODA1OXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+              src={ProfesoresAngelF}
               alt="Docentes trabajando con estudiantes"
               className="rounded-2xl shadow-xl relative z-10 w-full h-auto object-cover"
             />

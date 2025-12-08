@@ -1,5 +1,6 @@
 import { BookOpen, Baby, School, GraduationCap } from "lucide-react";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
+import AlumnosAngelF from './Images/AlumnosAngelF.png';
 
 export function Grados() {
   const niveles = [
@@ -86,7 +87,7 @@ export function Grados() {
             <div className="absolute -top-4 -right-4 w-24 h-24 bg-primary/20 rounded-full blur-2xl"></div>
             <div className="absolute -bottom-4 -left-4 w-32 h-32 bg-secondary/20 rounded-full blur-2xl"></div>
             <ImageWithFallback
-              src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxoYXBweSUyMHNjaG9vbCUyMGNoaWxkcmVuJTIwY2xhc3Nyb29tfGVufDF8fHx8MTc2MjYwODA1OXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+              src={AlumnosAngelF}
               alt="Estudiantes en el aula"
               className="rounded-2xl shadow-xl relative z-10 w-full h-auto object-cover"
             />
