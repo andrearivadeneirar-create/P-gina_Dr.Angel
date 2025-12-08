@@ -1,4 +1,5 @@
 import { ImageWithFallback } from "./figma/ImageWithFallback";
+import PortadaAngelD from './Images/PortadaAngelF.png';
 
 export function Hero() {
   return (
@@ -22,10 +23,10 @@ export function Hero() {
           </div>
           <div className="hidden md:block">
             <ImageWithFallback
-              src="https://images.unsplash.com/photo-1714742016775-111a6d5768f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlbGVtZW50YXJ5JTIwc2Nob29sJTIwYnVpbGRpbmd8ZW58MXx8fHwxNzYyNjA4MDU5fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
-              alt="Escuela Municipal Dr. Ángel Felicísimo Rojas"
-              className="rounded-2xl shadow-2xl w-full h-auto object-cover"
-            />
+  src={PortadaAngelD}
+  alt="Escuela Municipal Dr. Ángel Felicísimo Rojas"
+  className="rounded-2xl shadow-2xl w-full h-auto object-cover"
+/>
           </div>
         </div>
       </div>
